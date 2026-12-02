@@ -15,10 +15,10 @@ There is no build step. The site is plain HTML and works on any static host.
 
 1. Edit `index.html` (or ask Claude to).
 2. Commit and push to `main`.
-3. If Netlify is connected to this repository, the live site updates on its own within a minute.
+3. If the hosting service is connected to this repository, the live site updates on its own within a minute.
 
 ## Brand rules
 
 - Colours: Tyrian purple `#66023C`, deep aubergine `#1E0A16`, ivory `#F7F1EA`, gold `#C9A227` (accent only, never text on ivory).
-- Fonts: Cormorant Garamond for headlines, Jost for everything else.
+- Fonts: Inter Display for headlines, Inter for everything else. The logo keeps Cormorant Garamond (TYRIAN) and Jost (CREATIVE HOUSE).
 - Photography is not a Tyrian Creative House service and never appears on this site.

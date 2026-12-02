@@ -18,12 +18,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:opsz,wght@14..32,400..700&family=Jost:wght@500&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a private house, calm and certain; short sentences, no hype.
    IDEA: a royal house's printed folio, purple cover, ivory pages, gold seal.
    PICTURE: three short-form video frames fanned like a hand of cards, the crown on the middle one, a gold drop falling in.
-   COLOUR and TYPE: Tyrian purple, aubergine, ivory, gold as accent only; Cormorant Garamond headlines, Jost text.
+   COLOUR and TYPE: Tyrian purple, aubergine, ivory, gold as accent only; Inter Display headlines, Inter text; the logo keeps Cormorant Garamond and Jost.
    LAYOUT: purple cover hero, ivory statement, service menu, process on purple, the name story, enquiry form, aubergine footer. */
 :root{color-scheme:light dark;
   --p:#66023C;--a:#1E0A16;--i:#F7F1EA;--g:#C9A227;
@@ -32,7 +32,7 @@
   --line:light-dark(rgba(30,10,22,.14),rgba(247,241,234,.16));
   --head:light-dark(#66023C,#F7F1EA);
   --card:light-dark(rgba(102,2,60,.05),rgba(247,241,234,.05));
-  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',Arial,sans-serif}
+  --logo:'Cormorant Garamond',Georgia,serif;--logo2:'Jost',Arial,sans-serif;--display:'Inter Display','Inter',Arial,sans-serif;--sans:'Inter',Arial,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -40,8 +40,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);ov
 a{color:inherit}
 .band{padding:clamp(56px,8vw,120px) max(5vw,18px)}
 .wrap{max-width:1240px;margin:0 auto}
-h1,h2{font-family:var(--serif);font-weight:600;line-height:1.05;text-wrap:balance;margin:0}
-h2{font-size:clamp(36px,4.6vw,52px);color:var(--head)}
+h1,h2{font-family:var(--display);font-weight:700;letter-spacing:-.025em;font-optical-sizing:auto;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4vw,48px);color:var(--head)}
 h3{font:500 20px/1.3 var(--sans);margin:0 0 8px}
 p{margin:0}
 .lede{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:60ch}
@@ -54,14 +54,14 @@ p{margin:0}
 .nav{position:sticky;top:0;z-index:5;background:var(--p);color:var(--i);border-bottom:1px solid rgba(247,241,234,.1)}
 .nav .wrap{display:flex;align-items:center;gap:28px;min-height:72px;padding:0 max(5vw,18px);max-width:none}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.brand b{display:block;font:600 24px/1 var(--serif);letter-spacing:.16em}
-.brand small{display:block;font:500 9.5px/1 var(--sans);letter-spacing:.42em;margin-top:5px;opacity:.9}
+.brand b{display:block;font:600 24px/1 var(--logo);letter-spacing:.16em}
+.brand small{display:block;font:500 9.5px/1 var(--logo2);letter-spacing:.42em;margin-top:5px;opacity:.9}
 .links{display:flex;gap:26px}.links a{text-decoration:none;font-size:15px;opacity:.85}.links a:hover{opacity:1}
 .nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 /* hero */
 .hero{background:var(--p);color:var(--i);padding-top:clamp(40px,6vw,88px);padding-bottom:0;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}
-.hero h1{font-size:clamp(44px,6.4vw,84px)}
+.hero h1{font-size:clamp(40px,5.6vw,72px)}
 .hero .lede{color:rgba(247,241,234,.82);margin:24px 0 34px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .hero-copy{padding-bottom:clamp(48px,7vw,104px)}
@@ -93,7 +93,7 @@ p{margin:0}
   .btn:hover,.v:hover,.item:hover svg{transform:none}}
 /* statement */
 .state .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
-.state h2{font-size:clamp(48px,7.4vw,96px)}
+.state h2{font-size:clamp(42px,6.2vw,80px)}
 .seal{width:44px;height:2px;background:var(--g);margin:0 0 22px}
 /* services */
 .svc{border-top:1px solid var(--line)}
@@ -105,7 +105,7 @@ p{margin:0}
 .note{margin-top:28px;font-size:15px;color:var(--soft)}
 .offer{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px 48px;align-items:center;background:var(--p);color:var(--i);border-radius:4px;padding:clamp(26px,4vw,48px);margin-bottom:clamp(40px,5vw,64px)}
 .offer small{display:block;font-size:14px;opacity:.8;margin-bottom:10px}
-.offer h3{font:600 clamp(32px,3.6vw,44px)/1.05 var(--serif);margin:0 0 14px}
+.offer h3{font:700 clamp(28px,3.2vw,40px)/1.08 var(--display);letter-spacing:-.02em;margin:0 0 14px}
 .offer p{color:rgba(247,241,234,.84)}
 .offer .side{display:grid;gap:12px;justify-items:start}
 .offer .side span{font-size:14px;opacity:.8}
@@ -131,8 +131,8 @@ p{margin:0}
 .founder .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;max-width:1000px}
 .dp{display:block;width:clamp(170px,20vw,240px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 6px var(--bg),0 0 0 7.5px var(--g),0 24px 48px -24px rgba(30,10,22,.55)}
 .founder small{display:block;font-size:14px;color:var(--soft);margin-bottom:14px}
-.mono{width:clamp(120px,14vw,168px);aspect-ratio:1;border-radius:50%;background:var(--p);color:var(--i);display:grid;place-items:center;font:600 clamp(44px,5vw,60px)/1 var(--serif);letter-spacing:.06em;box-shadow:0 0 0 6px var(--bg),0 0 0 7px var(--g)}
-.founder blockquote{margin:0;font:500 clamp(24px,2.6vw,32px)/1.3 var(--serif);color:var(--head);text-wrap:pretty}
+.mono{width:clamp(120px,14vw,168px);aspect-ratio:1;border-radius:50%;background:var(--p);color:var(--i);display:grid;place-items:center;font:600 clamp(44px,5vw,60px)/1 var(--logo);letter-spacing:.06em;box-shadow:0 0 0 6px var(--bg),0 0 0 7px var(--g)}
+.founder blockquote{margin:0;font:500 clamp(21px,2.2vw,27px)/1.4 var(--display);letter-spacing:-.01em;color:var(--head);text-wrap:pretty}
 .founder cite{display:block;margin-top:18px;font:500 16px var(--sans);font-style:normal}
 .founder cite span{color:var(--soft);font-weight:400}
 /* process */
@@ -142,12 +142,12 @@ p{margin:0}
 .steps:before{content:"";position:absolute;left:6px;right:0;top:6px;height:1px;background:rgba(201,162,39,.55)}
 .steps li{position:relative;padding-top:36px}
 .steps li:before{content:"";position:absolute;left:0;top:0;width:13px;height:13px;border-radius:50%;background:var(--g)}
-.steps h3{font:600 34px/1.05 var(--serif);margin-bottom:12px}
+.steps h3{font:700 26px/1.1 var(--display);letter-spacing:-.02em;margin-bottom:12px}
 .steps p{color:rgba(247,241,234,.78);font-size:16px}
 /* name */
 .name .wrap{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(28px,5vw,80px);align-items:center}
 .swatch{aspect-ratio:1/1;width:100%;max-width:360px;justify-self:center;border-radius:4px;background:var(--p);color:var(--i);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;padding:clamp(22px,3vw,36px);box-shadow:0 30px 60px -30px rgba(30,10,22,.55)}
-.swatch b{font:600 clamp(32px,3.2vw,40px)/1 var(--serif)}
+.swatch b{font:700 clamp(28px,2.8vw,34px)/1.05 var(--display);letter-spacing:-.02em}
 .swatch span{font-size:14px;opacity:.8}
 .swatch svg{width:clamp(96px,10vw,128px)}
 .name .copy p+p{margin-top:18px}
@@ -161,7 +161,7 @@ p{margin:0}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px)}
 .direct{margin-top:32px;display:grid;gap:6px}
 .direct small{font-size:14px;color:var(--soft)}
-.direct a{font:600 30px/1.1 var(--serif);color:var(--head);text-decoration:none;white-space:nowrap}
+.direct a{font:600 26px/1.15 var(--display);letter-spacing:-.01em;color:var(--head);text-decoration:none;white-space:nowrap}
 form{display:grid;gap:18px;background:var(--card);padding:clamp(22px,3vw,36px);border-radius:4px}
 label{display:grid;gap:6px;font-size:15px;font-weight:500}
 input,select,textarea{font:16px var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:12px 14px;min-height:48px;width:100%}
@@ -347,7 +347,7 @@ footer nav a{text-decoration:none;opacity:.8;font-size:15px}footer nav a:hover{o
         <small>WhatsApp</small>
         <a class="wa" href="#contact">0705 992 9968</a>
         <small style="margin-top:14px">Email</small>
-        <a href="mailto:tyriancreativehouse@gmail.com" style="font-size:clamp(20px,2.4vw,26px);white-space:normal;overflow-wrap:anywhere">tyriancreativehouse@gmail.com</a>
+        <a href="mailto:hello@tyriancreativehouse.com" style="font-size:clamp(20px,2.4vw,26px);white-space:normal;overflow-wrap:anywhere">hello@tyriancreativehouse.com</a>
         <small style="margin-top:14px">Follow</small>
         <div class="social"><a href="https://www.tiktok.com/@tyrian.creative.h" target="_blank" rel="noopener" aria-label="Tyrian Creative House on TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.8a4.3 4.3 0 0 1-1-2.8h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.3-1.6Z" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@tyriancreativehouse" target="_blank" rel="noopener" aria-label="Tyrian Creative House on YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15V9l5.2 3L10 15Z" fill="currentColor"/></svg></a><a href="https://x.com/tyriancreativeh" target="_blank" rel="noopener" aria-label="Tyrian Creative House on X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.3L5.6 21h-3l7.1-8.1L2.2 3h6.2l4.4 5.8L17.8 3Zm-1 16.2h1.7L7.3 4.7H5.5l11.3 14.5Z" fill="currentColor"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597126709532" target="_blank" rel="noopener" aria-label="Tyrian Creative House on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z" fill="currentColor"/></svg></a><a href="https://www.snapchat.com/@tyriancreativeh" target="_blank" rel="noopener" aria-label="Tyrian Creative House on Snapchat" title="Snapchat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2.9 0 5 2.2 5 5.1v2.2c.4.2 1 .1 1.4-.1.5-.2 1 .3.8.8-.3.6-1.4.9-2 1.2.4 1.4 1.8 3 3.5 3.5.5.1.5.8 0 1-.8.4-1.7.4-2 .9-.2.4 0 1-.6 1.1-.7.1-1.5-.2-2.4.2-.9.4-1.7 1.4-3.7 1.4s-2.8-1-3.7-1.4c-.9-.4-1.7-.1-2.4-.2-.6-.1-.4-.7-.6-1.1-.3-.5-1.2-.5-2-.9-.5-.2-.5-.9 0-1 1.7-.5 3.1-2.1 3.5-3.5-.6-.3-1.7-.6-2-1.2-.2-.5.3-1 .8-.8.4.2 1 .3 1.4.1V8.1C7 5.2 9.1 3 12 3Z" fill="currentColor"/></svg></a></div>
       </div>
@@ -375,7 +375,7 @@ footer nav a{text-decoration:none;opacity:.8;font-size:15px}footer nav a:hover{o
       <span><b>TYRIAN</b><small>CREATIVE HOUSE</small></span>
     </a>
     <nav aria-label="Footer">
-      <a href="#services">Services</a><a href="#process">How we work</a><a href="#about">About</a><a href="#contact">Contact</a><a href="mailto:tyriancreativehouse@gmail.com">tyriancreativehouse@gmail.com</a>
+      <a href="#services">Services</a><a href="#process">How we work</a><a href="#about">About</a><a href="#contact">Contact</a><a href="mailto:hello@tyriancreativehouse.com">hello@tyriancreativehouse.com</a>
     </nav>
     <div class="social"><a href="https://www.tiktok.com/@tyrian.creative.h" target="_blank" rel="noopener" aria-label="Tyrian Creative House on TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.8a4.3 4.3 0 0 1-1-2.8h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.3-1.6Z" fill="currentColor"/></svg></a><a href="https://www.youtube.com/@tyriancreativehouse" target="_blank" rel="noopener" aria-label="Tyrian Creative House on YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15V9l5.2 3L10 15Z" fill="currentColor"/></svg></a><a href="https://x.com/tyriancreativeh" target="_blank" rel="noopener" aria-label="Tyrian Creative House on X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.3L5.6 21h-3l7.1-8.1L2.2 3h6.2l4.4 5.8L17.8 3Zm-1 16.2h1.7L7.3 4.7H5.5l11.3 14.5Z" fill="currentColor"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597126709532" target="_blank" rel="noopener" aria-label="Tyrian Creative House on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z" fill="currentColor"/></svg></a><a href="https://www.snapchat.com/@tyriancreativeh" target="_blank" rel="noopener" aria-label="Tyrian Creative House on Snapchat" title="Snapchat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2.9 0 5 2.2 5 5.1v2.2c.4.2 1 .1 1.4-.1.5-.2 1 .3.8.8-.3.6-1.4.9-2 1.2.4 1.4 1.8 3 3.5 3.5.5.1.5.8 0 1-.8.4-1.7.4-2 .9-.2.4 0 1-.6 1.1-.7.1-1.5-.2-2.4.2-.9.4-1.7 1.4-3.7 1.4s-2.8-1-3.7-1.4c-.9-.4-1.7-.1-2.4-.2-.6-.1-.4-.7-.6-1.1-.3-.5-1.2-.5-2-.9-.5-.2-.5-.9 0-1 1.7-.5 3.1-2.1 3.5-3.5-.6-.3-1.7-.6-2-1.2-.2-.5.3-1 .8-.8.4.2 1 .3 1.4.1V8.1C7 5.2 9.1 3 12 3Z" fill="currentColor"/></svg></a></div>
     <p class="legal">© 2026 Tyrian Creative House Limited. Registered with the Corporate Affairs Commission, RC 10020176.</p>
